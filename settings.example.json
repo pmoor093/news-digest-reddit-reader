@@ -1,0 +1,6 @@
+{
+  "reddit_username": "your_reddit_username",
+  "subreddits": ["Edmonton", "Calgary"],
+  "interest_keywords": ["council", "budget", "health care"],
+  "state_dir": "state"
+}

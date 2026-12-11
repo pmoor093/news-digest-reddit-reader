@@ -1,0 +1,6 @@
+# Private to the owner's computer: never commit these.
+settings.json
+state/
+__pycache__/
+*.pyc
+*.tmp
